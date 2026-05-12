@@ -1,0 +1,28 @@
+{% extends "core/base.html" %}
+
+{% block content %}
+
+<h2>Review Log</h2>
+
+<h3>{{ log.title }}</h3>
+<p>{{ log.description }}</p>
+
+<form method="POST">
+{% csrf_token %}
+
+<textarea name="comment"
+placeholder="Supervisor comment"></textarea>
+
+<br><br>
+
+<button name="action" value="approve">
+Approve
+</button>
+
+<button name="action" value="reject">
+Reject
+</button>
+
+</form>
+
+{% endblock %}

@@ -1,0 +1,49 @@
+{% extends "core/base.html" %}
+
+{% block content %}
+
+<h2>My Logs</h2>
+
+<a href="{% url 'create_log' %}">
+    Add New Log
+</a>
+
+<hr>
+
+{% for log in logs %}
+
+    <h3>{{ log.date }}</h3>
+
+    <p>{{ log.title }}</p>
+
+    <p>Status: {{ log.status }}</p>
+
+    {% if log.evidence %}
+       <a href="{{ log.evidence.url }}">View Evidence</a>
+{% endif %}
+
+<hr>
+
+{% endfor %}
+{% if log.supervisor_comment %}
+<p>Supervisor Feedback:
+{{ log.supervisor_comment }}
+</p>
+{% endif %}
+    <a href="{% url 'update_log' log.id %}">
+        Edit
+    </a>
+
+    <a href="{% url 'delete_log' log.id %}">
+        Delete
+    </a>
+
+    <hr>
+
+{% empty %}
+
+    <p>No logs yet.</p>
+
+{% endfor %}
+
+{% endblock %}

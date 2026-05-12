@@ -1,0 +1,19 @@
+{% extends "core/base.html" %}
+
+{% block content %}
+
+<h2>Delete Log</h2>
+
+<p>Are you sure?</p>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <button type="submit">
+        Confirm Delete
+    </button>
+
+</form>
+
+{% endblock %}

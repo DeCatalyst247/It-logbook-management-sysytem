@@ -1,0 +1,86 @@
+{% extends "core/base.html" %}
+
+{% block content %}
+
+<style>
+
+.hero{
+    text-align:center;
+    padding:60px;
+}
+
+.hero h1{
+    font-size:40px;
+    color:#0d6efd;
+}
+
+.hero p{
+    font-size:18px;
+    color:#555;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:220px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.contact{
+    margin-top:60px;
+    text-align:center;
+    font-weight:bold;
+    color:#333;
+}
+
+</style>
+
+<div class="hero">
+
+    <h1>🚀 Welcome to IT Logbook Management System</h1>
+
+    <p>
+        A digital SIWES platform for students, supervisors,
+        and institutions to manage industrial training records.
+    </p>
+
+</div>
+
+
+<div class="card-container">
+
+    <div class="card">
+        <h3>✅ Day 1</h3>
+        <p>Project Setup Completed</p>
+    </div>
+
+    <div class="card">
+        <h3>✅ Day 2</h3>
+        <p>User Authentication Ready</p>
+    </div>
+
+    <div class="card">
+        <h3>✅ Day 3</h3>
+        <p>Logbook System Built</p>
+    </div>
+
+</div>
+
+
+<div class="contact">
+    📞 Connect With Me: 09024724718
+</div>
+
+{% endblock %}
